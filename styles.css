@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+ 
+}
+
+body {
+  background: #f8f8f6;
+  
+}
+
+/* NAVBAR */
+nav{
+  padding: 20px 80px;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  display: flex;
+}
+.aura a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+.btn{
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+
+.rizz{
+  padding: 220px 20px;
+  color: white;
+  background-color: black;
+  text-align: center;
+  background: url("../assets/hero-bg.png");
+
+}
+
+.rizz h1 span{
+  color:rgba(48,184,104,1)
+}
+
+.click{
+  gap: 5px;
+}
+
+.sus{
+    padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: white;
+  background-color: rgba(48,184,104,1);
+  color: white;
+}
+
+.sup{
+     padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  
+}
+                
+
+
+.siuu{
+  padding: 6px 14px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  background-color: white;
+  font-size: 14px;
+  display: inline-block;
+  color: black;
+
+}
+
+
+.max{
+  padding: 80px 60px;
+  text-align: center;
+}
+.cards {
+align-items: center;
+display: flex;
+  gap: 25px;
+ margin: 120px;
+}
+
+.card-container{
+padding: 30px;
+border-radius: 12px;
+background-color: white;
+box-shadow: 0 10 25 rgba(83, 83, 83, 0);
+}
